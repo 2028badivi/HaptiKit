@@ -2,6 +2,8 @@
 
 The first-ever remote to control your entire `operating system` (Haptic Interface) using `voice`, `eyes`, `hands`, and `haptics`. This haptic interface is meant to simulate Windows 95, and complete control of the computer to link multiple assistive technologies together into a cohesive unit.
 
+<img width="3768" height="2616" alt="HaptiKit 2 0 (2)" src="https://github.com/user-attachments/assets/3e4e796c-cfdf-4d2f-b42b-871840262caa" />
+
 HaptiKit AI: A simple application embedded into the HaptiKit OS that accurately spots daily assistive technology objects in real-time and uses sound and haptics to give you feedback. You can use the remote to send morse code to the AI to ask it to describe the environment around you, and it will respond in morse code through buzzing and vibrations.
 
 ### Some Important Features
